@@ -1,0 +1,7 @@
+{
+  "module": "VLM-Vision-UI-Tester",
+  "test_target": "testbed_ui/index.html",
+  "mode": "Coordinate-Actuation",
+  "dom_scramble_bypassed": true,
+  "status": "SUCCESS"
+}
